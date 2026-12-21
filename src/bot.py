@@ -121,7 +121,7 @@ class MirrorBot(Bot):
         if mirror_matrix is not mirror_xy:
             car_state.physics.rotation.roll *= -1 # type: ignore
 
-        self.set_game_state(
+        self.set_game_state_parts(
             cars={self.index: car_state},
             balls={0: ball_state} if impossible_ball else {},
         )
